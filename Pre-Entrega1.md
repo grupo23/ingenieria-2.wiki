@@ -1,1 +1,0 @@
-Este es el lugar donde vamos a tener los documentos en la versión de borradores
