@@ -1,20 +1,20 @@
 1.-  como administrador deseo dar de alta una categoría     
 2.-  como administrador deseo dar de baja una categoría   
-3.-  como administrador deseo modificar una categoría
-4.-  como usuario deseo ver los últimos productos registrados
-5.-  como usuario registrado deseo ver el listado de una categoría
-6.-  como usuario deseo buscar un producto
-7.-  como usuario registrado deseo filtrar productos
-8.-  como usuario deseo registrarme en el sistema para acceder a los servicios  
-9.-  como usuario registrado deseo loguearme para ingresar en el sistema
-10.-  como usuario registrado deseo recuperar la clave
-11.-  como usuario registrado deseo cerrar la sesión para salir del sistema
-12.-  como usuario registrado deseo darme de baja                                                                                      
-13.-  como usuario registrado deseo modificar mis datos 
-14.-  como usuario registrado deseo ver las ofertas realizadas por los demás usuarios
-15.-  como usuario registrado deseo postularme a un producto
-16.-  como usuario registrado deseo modificar el monto ofrecido por un producto
-17.- como usuario registrado deseo realizar una pregunta o comentario sobre un producto para el cual me he postulado
+3.-  como administrador deseo modificar una categoría   
+4.-  como usuario deseo ver los últimos productos registrados       
+5.-  como usuario registrado deseo ver el listado de una categoría        
+6.-  como usuario deseo buscar un producto           
+7.-  como usuario registrado deseo filtrar productos        
+8.-  como usuario deseo registrarme en el sistema para acceder a los servicios         
+9.-  como usuario registrado deseo loguearme para ingresar en el sistema               
+10.-  como usuario registrado deseo recuperar la clave                  
+11.-  como usuario registrado deseo cerrar la sesión para salir del sistema                  
+12.-  como usuario registrado deseo darme de baja                                                                                                         
+13.-  como usuario registrado deseo modificar mis datos                         
+14.-  como usuario registrado deseo ver las ofertas realizadas por los demás usuarios                    
+15.-  como usuario registrado deseo postularme a un producto                    
+16.-  como usuario registrado deseo modificar el monto ofrecido por un producto                  
+17.- como usuario registrado deseo realizar una pregunta o comentario sobre un producto para el cual me he postulado                      
 18.- como usuario registrado deseo responder a una pregunta o comentario sobre un producto que he registrado
 19.-  como usuario registrado deseo elegir al ganador de mi producto
 20.-  como usuario registrado deseo registrar un producto para poder subastarlo
