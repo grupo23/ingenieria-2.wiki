@@ -1,3 +1,5 @@
+[Historias de Usuario](https://github.com/grupo23/ingenieria-2/blob/master/entrega%202/Historias%20de%20Usuarios.doc)
+
 1.-  como administrador deseo dar de alta una categoría     
 2.-  como administrador deseo dar de baja una categoría   
 3.-  como administrador deseo modificar una categoría   
