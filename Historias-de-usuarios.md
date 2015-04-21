@@ -15,7 +15,7 @@
 15.-  como usuario registrado deseo postularme a un producto                    
 16.-  como usuario registrado deseo modificar el monto ofrecido por un producto                  
 17.- como usuario registrado deseo realizar una pregunta o comentario sobre un producto para el cual me he postulado                      
-18.- como usuario registrado deseo responder a una pregunta o comentario sobre un producto que he registrado
+18.- como usuario registrado deseo responder a una pregunta o comentario sobre un producto que he registrado         
 19.-  como usuario registrado deseo elegir al ganador de mi producto                   
 20.-  como usuario registrado deseo registrar un producto para poder subastarlo                   
 21.-  como usuario registrado deseo cancelar un producto para sacarlo de la subasta               
