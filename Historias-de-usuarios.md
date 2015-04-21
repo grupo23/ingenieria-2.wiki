@@ -1,5 +1,5 @@
-1.-  como administrador deseo dar de alta una categoría 
-2.-  como administrador deseo dar de baja una categoría
+1.-  como administrador deseo dar de alta una categoría     
+2.-  como administrador deseo dar de baja una categoría   
 3.-  como administrador deseo modificar una categoría
 4.-  como usuario deseo ver los últimos productos registrados
 5.-  como usuario registrado deseo ver el listado de una categoría
