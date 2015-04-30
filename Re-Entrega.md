@@ -1,1 +1,1 @@
-[Aqui esta la documentación Std 830 con su respectiva modificación](https://github.com/grupo23/ingenieria-2/tree/master/Re%20Entrega)
+[Re Entrega](https://github.com/grupo23/ingenieria-2/tree/master/Re%20Entrega)
