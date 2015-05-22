@@ -6,3 +6,7 @@ andrewmcpray@gmail.com y miguel_666_lp@yahoo.com.ar como el team scrum
 Segunda etapa
             miguel_666_lp@yahoo.com.ar como master scrum
             andrewmcpray@gmail.com y sonia-epr@hotmail.com como el team scrum
+
+Tercera etapa
+           andrewmcpray@gmail.com como master scrum
+            miguel_666_lp@yahoo.com.ar y sonia-epr@hotmail.com como el team scrum         
