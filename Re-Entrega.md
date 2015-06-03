@@ -1,1 +1,0 @@
-[Re Entrega](https://github.com/grupo23/ingenieria-2/tree/master/Re%20Entrega)
